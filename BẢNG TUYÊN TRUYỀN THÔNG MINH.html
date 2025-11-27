@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BẢNG TUYÊN TRUYỀN THÔNG MINH</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(to bottom, #a0e9ff, #fff9b0);
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Header */
+header {
+  background: rgba(255, 179, 71, 0.95);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  z-index: 10;
+  position: relative;
+}
+header h1 { font-size: 3em; margin-bottom: 10px; }
+header p { font-size: 1.5em; }
+
+/* Main Grid */
+main {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+  padding: 60px 20px;
+  justify-items: center;
+  position: relative;
+  z-index: 10;
+}
+
+/* Card */
+.card {
+  background: rgba(255, 243, 224, 0.95);
+  border-radius: 40px;
+  width: 440px;
+  height: 440px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  font-size: 2em;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+.card img {
+  width: 160px;
+  height: 160px;
+  margin-bottom: 20px;
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 25px rgba(0,0,0,0.4);
+  background-color: #ffd37f;
+  color: #ff4c4c;
+}
+.card:hover img { transform: scale(1.4); }
+
+/* Footer */
+footer {
+  background: rgba(255, 179, 71, 0.95);
+  color: white;
+  text-align: center;
+  padding: 40px;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  margin-top: 40px;
+  font-size: 1.2em;
+  position: relative;
+  z-index: 10;
+}
+
+/* Bong bóng */
+.bubble {
+  position: absolute;
+  bottom: -50px;
+  border-radius: 50%;
+  opacity: 0.7;
+  animation: floatUp linear infinite;
+}
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-300px) scale(1.3); }
+  100% { transform: translateY(-600px) scale(1); }
+}
+
+/* Mây trôi */
+.cloud {
+  position: absolute;
+  top: 50px;
+  width: 200px;
+  height: 100px;
+  background: rgba(255,255,255,0.8);
+  border-radius: 100px;
+  animation: moveCloud linear infinite;
+}
+@keyframes moveCloud {
+  0% { left: -250px; }
+  100% { left: 100%; }
+}
+
+/* Chim cánh cụt */
+.penguin {
+  position: absolute;
+  bottom: 20px;
+  width: 80px;
+  height: 80px;
+  background: url('https://cdn-icons-png.flaticon.com/512/616/616408.png') no-repeat center/contain;
+  animation: movePenguin linear infinite;
+}
+@keyframes movePenguin {
+  0% { left: -100px; }
+  50% { left: 50%; }
+  100% { left: 110%; }
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  main { grid-template-columns: 1fr 1fr; gap: 40px; }
+  .card { width: 300px; height: 300px; font-size: 1.5em; }
+  .card img { width: 120px; height: 120px; margin-bottom: 15px; }
+}
+@media (max-width: 600px) {
+  main { grid-template-columns: 1fr; gap: 30px; }
+  .card { width: 250px; height: 250px; font-size: 1.2em; }
+  .card img { width: 100px; height: 100px; margin-bottom: 10px; }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>BẢNG TUYÊN TRUYỀN THÔNG MINH</h1>
+<p>Chọn mục để xem chi tiết</p>
+</header>
+
+<!-- Bong bóng nhiều màu -->
+<div class="bubble" style="width:50px;height:50px;left:10%;background:#ff6f61;animation-duration:12s;"></div>
+<div class="bubble" style="width:40px;height:40px;left:25%;background:#f8b400;animation-duration:15s;"></div>
+<div class="bubble" style="width:60px;height:60px;left:50%;background:#6feaf6;animation-duration:18s;"></div>
+<div class="bubble" style="width:45px;height:45px;left:70%;background:#ffcc66;animation-duration:14s;"></div>
+
+<!-- Mây -->
+<div class="cloud" style="top:80px; animation-duration:60s;"></div>
+<div class="cloud" style="top:150px; width:250px; height:120px; animation-duration:80s;"></div>
+
+<!-- Chim cánh cụt -->
+<div class="penguin" style="animation-duration:20s;"></div>
+
+ <main>
+    <a class="card" href="https://drive.google.com/drive/folders/1F9kFjsyJOw3kqOBzWfm7r_0O-wftDHVR?usp=drive_link" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/942/942800.png" alt="Điểm danh">
+      Điểm danh bé
+    </a>
+    <a class="card" href="https://drive.google.com/drive/folders/1V2ZriC1LeJHJfNCLmLQ62f8kI7dpsE6a?usp=drive_link" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/2965/2965567.png" alt="Sức khỏe">
+      Tình trạng sức khỏe
+    </a>
+    <a class="card" href="https://drive.google.com/drive/folders/1hbXQQCNVLguqb3mQ_sV3uMfcO8FpcJuQ?usp=drive_link" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Kế hoạch giáo dục">
+      Kế hoạch học tập
+    </a>
+    <a class="card" href="https://drive.google.com/drive/folders/1lAYyOSCIl0QPyWCmuUyaViF3_IYmypqI?usp=drive_link" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/3524/3524637.png" alt="Trò chuyện">
+      Tin nhắn & Trò chuyện
+    </a>
+    <a class="card" href="https://drive.google.com/drive/folders/1662b4auFd4dsq4cMU9YyAlzypAthn9bz?usp=drive_link" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="Thực đơn">
+      Thực đơn hàng ngày
+    </a>
+    <a class="card" href="https://drive.google.com/drive/folders/1u925umiNpEf5JxmRgOblPxrLsJfx24eP?usp=drive_link" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/2910/2910761.png" alt="Hoạt động hằng ngày">
+      Hoạt động của bé
+    </a>
+  </main>
+
+<footer>
+<p>© 2025 Trường Mầm Non 10</p>
+</footer>
+</body>
+</html>
